@@ -42,9 +42,9 @@ func die():
 
 func drop_loot():
 	var loot_table = [
-		{"item": "Gold", "chance": 0.7},
-		{"item": "Potion", "chance": 0.5},
-		{"item": "Blood Staff", "chance": 0.1}
+		{"item": "Hand Crossbow", "chance": 1},
+		{"item": "Common Health Potion", "chance": 1},
+		{"item": "Blood Staff", "chance": 1}
 	]
 
 	for loot in loot_table:

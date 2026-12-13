@@ -19,7 +19,8 @@ wait_time = 20.0
 autostart = true
 
 [node name="Dungeon2" type="Sprite2D" parent="."]
-position = Vector2(264, 515)
+position = Vector2(672, 386)
+scale = Vector2(1.61914, 1.40039)
 texture = ExtResource("1_jpo1g")
 
 [node name="Enemy" type="Node2D" parent="."]
@@ -28,7 +29,7 @@ script = ExtResource("3_ap0hh")
 
 [node name="Sprite2D" type="Sprite2D" parent="Enemy"]
 modulate = Color(1, 1, 1, 0.694118)
-position = Vector2(-9, -379)
+position = Vector2(393, -317)
 scale = Vector2(0.585007, 0.568115)
 texture = ExtResource("4_nmwyv")
 
@@ -56,25 +57,32 @@ tab_size = 10
 
 [node name="WraithTakesDamage" type="AudioStreamPlayer" parent="Enemy"]
 stream = ExtResource("6_4mmrg")
+volume_db = -17.801
+pitch_scale = 0.39
 
 [node name="WraithDies" type="AudioStreamPlayer" parent="Enemy"]
 stream = ExtResource("7_dm03w")
+volume_db = -18.738
+pitch_scale = 0.75
 
 [node name="Player" type="Node2D" parent="."]
 position = Vector2(280, 860)
 script = ExtResource("6_w7tar")
 
 [node name="Panel" type="Panel" parent="Player"]
-offset_left = -256.0
-offset_top = -339.0
-offset_right = 243.0
-offset_bottom = -238.0
+offset_left = -276.0
+offset_top = -846.0
+offset_right = 9.0
+offset_bottom = -699.0
 
 [node name="HBoxContainer" type="HBoxContainer" parent="Player/Panel"]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_top = -6.0
+offset_right = -11.0
+offset_bottom = -6.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 16
@@ -109,13 +117,12 @@ size_flags_horizontal = 4
 
 [node name="GridContainer" type="GridContainer" parent="UI"]
 layout_mode = 0
-offset_left = 18.0
-offset_top = 649.0
-offset_right = 546.0
-offset_bottom = 937.0
+offset_left = 24.0
+offset_top = 182.0
+offset_right = 283.0
+offset_bottom = 726.0
 theme_override_constants/h_separation = 16
 theme_override_constants/v_separation = 16
-columns = 2
 
 [node name="AttackButton" type="Button" parent="UI/GridContainer"]
 custom_minimum_size = Vector2(248, 124)
